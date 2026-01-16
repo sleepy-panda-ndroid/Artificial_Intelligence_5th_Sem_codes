@@ -255,9 +255,6 @@ int main(int argc, char* argv[]) {
             fout << graph_name << "," << n << "," << m << ","
                  << rand_cut << "," << greedy << "," << semi_greedy << ","
                  << local << "," << grasp << "\n";
-            cout << graph_name << "," << n << "," << m << ","
-                 << rand_cut << "," << greedy << "," << semi_greedy << ","
-                 << local << "," << grasp << "\n";
         }
     }
 
@@ -265,3 +262,4 @@ int main(int argc, char* argv[]) {
     cout << "Results written to 2105148.csv" << endl;
     return 0;
 }
+
